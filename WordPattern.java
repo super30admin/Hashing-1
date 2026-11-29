@@ -1,3 +1,8 @@
+// Time Complexity: O(n + m), where n is the pattern length and m is the character length of str.
+// Space Complexity: O(w) for the split words array, character-to-word map, and used-words set.
+// After splitting str by spaces and checking equal length with pattern, each letter is matched
+// one-to-one against its word via a map and set, returning false on mismatches or reuse.
+
 class WordPattern {
 
     public boolean wordPattern(String pattern, String str) {
