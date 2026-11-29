@@ -1,3 +1,8 @@
+// Time Complexity: O(n), where n is the length of s and t.
+// Space Complexity: O(k), where k is the number of distinct characters in the character set.
+// A single pass pairs characters at matching indices using an s-to-t map for consistency and a
+// set of seen t characters for uniqueness, returning false on any conflict or duplicate target.
+
 class IsomorphicStrings {
 
     public boolean isIsomorphic(String s, String t) {
