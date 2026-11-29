@@ -1,3 +1,8 @@
+// Time Complexity: O(n * k), where n is the number of strings and k is the max string length.
+// Space Complexity: O(n * k) to store serialized frequency keys and grouped output lists.
+// Each word is converted into a 26-letter frequency signature key and grouped into a hash map
+// list of matching anagrams, with the map values returned as the grouped result.
+
 class Anagram {
 
     private final Map<String, List<String>> groupedAnagrams;
